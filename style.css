@@ -5,6 +5,8 @@ body {
   line-height: 24px ;
   font-size: 16px;
   text-align: center;
+  background-image: url(images/clay-banks-bcaFHquzu3M-unsplash.jpg);
+  background-size: 40%;
 }
 
 h1, h2, h3 {
@@ -33,7 +35,7 @@ a:hover {
 
 .container {
   width: 500px;
-  margin: 20px auto;
+  margin: 70px auto;
 }
 
 .list-inline > li {
