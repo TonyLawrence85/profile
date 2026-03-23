@@ -1,0 +1,72 @@
+body {
+  font-family: "Garamond", sans-serif;
+  background-color: #EBEAE4;
+  color: #5A5948 ;
+  line-height: 24px ;
+  font-size: 16px;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  color:#609B4E;
+  background-color:#EBEAE4 ;
+  line-height: 1.5px;
+  font-size: 24px;
+}
+
+a {
+  text-decoration: none;
+  color:#C59B76
+}
+
+a:hover {
+  color:#181717
+}
+
+.card {
+  background:#EBEAE4;
+  padding: 50px;
+  border: 1px solid lightgrey;
+  border-radius: 5%;
+  box-shadow: 10px 10px 10px rgba(208, 201, 201, 0.50);
+}
+
+.container {
+  width: 500px;
+  margin: 20px auto;
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 0px 20px;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0px;
+}
+
+#logo {
+  border-radius: 20%
+}
+
+@media (max-width: 960px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* Pour un écran < 720px, cette classe CSS s'applique */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Pour un écran < 540px, cette classe CSS s'applique */
+  .container {
+    width: 400px;
+  }
+}
